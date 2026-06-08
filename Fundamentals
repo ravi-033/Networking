@@ -1,1 +1,19 @@
 IP address - Unique address
+
+IPV4  --- Huge number of IP addresses are created
+172.16.3.4
+
+ifconfig / ipconfig
+
+1 byte = 8 bits
+4 bytes = 32 bits
+
+Maximum number in Ip address is 255
+172.32.16.1
+
+
+Subnet:
+CIDR range
+
+
+
