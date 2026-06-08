@@ -12,8 +12,35 @@ Maximum number in Ip address is 255
 172.32.16.1
 
 
-Subnet:
-CIDR range
+Subnet: (sub network of a bigger network)
+CIDR range 
+
+PORTS:
+jenkins -8080
+nginx - 80
+ports are unique for applications if they have already taken
+Port is a unique number for application.
+
+OSI model - 7 LAYERS of networking
+
+1. DNS resolution
+2. TCP handshake --- 3-way handshake (Ack, Sync, sync&ack)
+
+User ---- Router ---- DNS ---- ISP ---- 
+DNS  --- Domain Name Server (Domain names are present along with IP)
+
+L7 - APPLICATION LAYER ---- HTTPS REQUEST
+L6 - PRESENTATION LAYER  --- ENCRYPTION 
+L5 - SESSION LAYER
+L4 - TRANSPORT LAYER  --- TCP (HTTP)/UDP (DNS)
+L3 - 
+L2
+L1
+
+
+
+
+
 
 
 
